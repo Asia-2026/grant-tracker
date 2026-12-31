@@ -121,68 +121,65 @@ h1{font-family:var(--serif);font-weight:600;font-size:clamp(24px,4vw,32px);lette
 // ─────────────────────────────────────────────────────────────
 const GRANTS = [
 
-  // ── UPDATED 16 Nov 2026 — grants only, exact links, expired calls removed ──
+  // ── UPDATED 31 Dec 2026 — grants only, exact links, expired calls removed ──
+  {
+    ref: "DST/CPR/2026",
+    title: "DST Call for Centres for Policy Research (Policy Research Programme)",
+    org: "DST", cat: "Social Sciences", tier: 3,
+    deadlineDate: "2027-01-11", deadlineLabel: "11 Jan 2027, 23:59 hrs (UPMS portal open from 15 Dec 2026)",
+    isNew: true,
+    desc: "Grant-in-aid for Centres for Policy Research across ten STI policy themes, including financing STI, equity and inclusion, international STI engagement, AI and digital integration, and STI governance. Open to public research institutes, universities, recognised public-sector labs and not-for-profit research organisations; the PI needs at least 5 years of service left. Covers staff, consumables, travel and minor equipment.",
+    url: "https://www.dst.gov.in/static/uploads/2026/12/bbf6067e07c1e4e21239d96797647bdc.pdf"
+  },
   {
     ref: "ICMR/SMALL-ANV/2027",
     title: "ICMR Small Extramural Grants (ANVESHAN) 2027",
     org: "ICMR", cat: "Biomedical & Health", tier: 2,
-    deadlineDate: "2027-01-20", deadlineLabel: "20 Jan 2027, 17:00 hrs (portal opens 20 Nov 2026)",
-    isNew: true,
+    deadlineDate: "2027-01-20", deadlineLabel: "20 Jan 2027, 17:00 hrs",
     desc: "Investigator-initiated research grants across discovery, development, delivery and descriptive research on priority health conditions. Budget ₹10 lakh to under ₹2 Crore, up to 3 years. PIs from Indian medical and research institutes, universities, R&D labs, government bodies and recognised NGOs; ICMR institutes and scientists are not eligible as PIs.",
     url: "https://www.icmr.gov.in/icmrobject/uploads/Call/1793963029_1_smallanveshangrants2027.pdf"
   },
   {
-    ref: "ICSSR/SF/26-27-C2",
-    title: "ICSSR Senior Fellowship 2026-27 — 2nd Call",
-    org: "ICSSR", cat: "Social Sciences", tier: 1,
-    deadlineDate: "2026-11-20", deadlineLabel: "20 Nov 2026, 18:00 hrs",
+    ref: "ICMR/SMALL-FO/2027",
+    title: "ICMR Follow-on Small Extramural Grants (ANVESHAN) 2027",
+    org: "ICMR", cat: "Biomedical & Health", tier: 2,
+    deadlineDate: "2027-01-20", deadlineLabel: "20 Jan 2027, 17:00 hrs",
     isNew: true,
-    desc: "Two-year full-time research fellowship for experienced social scientists: ₹45,000 per month plus ₹40,000 per year contingency. Indian citizens aged 45-70 with a PhD and significant publications; 32 priority social science domains. Online applications open from 21 Oct 2026.",
-    url: "https://icssr.org/announcements/2nd-call-applications-icssrs-senior-fellowship-2026",
-    docType: "page"
+    desc: "Follow-on funding to build on earlier ICMR-supported work. Budget ₹10 lakh to under ₹2 Crore, up to 3 years; capped at 100 proposals. ICMR institutes and scientists are not eligible as PIs. Apply via the ICMR EPMS portal.",
+    url: "https://www.icmr.gov.in/icmrobject/uploads/Call/1793962863_2_smallanveshanfollowongrants2027.pdf"
   },
   {
-    ref: "ICMR/FIW/2026",
-    title: "ICMR First in the World Challenge Grants 2026",
+    ref: "ICMR/NISCHAYAK/2027",
+    title: "ICMR Intermediate Extramural Grants (NISCHAYAK ANVESHAN) 2027",
     org: "ICMR", cat: "Biomedical & Health", tier: 3,
-    deadlineDate: "2026-11-30", deadlineLabel: "30 Nov 2026, 17:30 hrs",
+    deadlineDate: "2027-01-20", deadlineLabel: "20 Jan 2027, 17:00 hrs",
     isNew: true,
-    desc: "High-risk, high-reward grants for health innovations that have never been tried anywhere in the world. Three stages: proof of concept up to ₹1 Cr (2 yrs), prototype up to ₹4 Cr (3 yrs), final product up to ₹8 Cr (4 yrs). Open to medical colleges, universities, R&D labs, registered NGOs, startups and MSMEs.",
-    url: "https://www.icmr.gov.in/icmrobject/uploads/Call/1790846907_call_fiw_2026.pdf"
+    desc: "Mid-sized investigator-initiated health research grants. Budget ₹2 Crore to under ₹8 Crore, up to 4 years. ICMR institutes and scientists are not eligible as PIs. Apply via the ICMR EPMS portal.",
+    url: "https://www.icmr.gov.in/icmrobject/uploads/Call/1793962811_3_intermediatenischayakanveshangrants2027.pdf"
   },
   {
-    ref: "DHR/HRD-NE/26-27",
-    title: "DHR HRD Sub-Scheme (North-East only) — Women Scientist Fellowship & NRI/PIO/OCI Research Support",
-    org: "DHR", cat: "Biomedical & Health", tier: 1,
-    deadlineDate: "2026-11-30", deadlineLabel: "30 Nov 2026, 17:00 hrs",
+    ref: "ICMR/NISCHAYAK-FO/2027",
+    title: "ICMR Follow-on Intermediate Extramural Grants (Follow-on NISCHAYAK) 2027",
+    org: "ICMR", cat: "Biomedical & Health", tier: 3,
+    deadlineDate: "2027-01-20", deadlineLabel: "20 Jan 2027, 17:00 hrs",
     isNew: true,
-    desc: "Research proposals invited for 2026-27 from the eight North-Eastern states (Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura) under DHR's Human Resource Development sub-scheme. Apply on the DHR e-PMS portal.",
-    url: "https://www.icmr.gov.in/icmrobject/uploads/Call/1790596857_calln_rdhr.pdf"
-  },
-  {
-    ref: "ANRF/PMECRG/2026",
-    title: "ANRF Prime Minister Early Career Research Grant (PM ECRG) 2026",
-    org: "ANRF", cat: "Science & Engineering", tier: 2,
-    deadlineDate: "2026-12-02", deadlineLabel: "2 Dec 2026 (per ANRF 2026 call calendar)",
-    isNew: true,
-    desc: "One-time career grant for early-career researchers: up to ₹60 lakh over 3 years plus overheads. Upper age limit 42 years, with relaxation for SC/ST/OBC, women and physically challenged applicants. Dates follow ANRF's published 2026 calendar (opens 2 Nov) — confirm the call is live on the ANRF portal before applying.",
-    url: "https://anrfonline.in/ANRF/ecrg_anrf",
-    docType: "page"
+    desc: "Follow-on funding for earlier ICMR-supported intermediate projects. Budget ₹2 Crore to under ₹8 Crore, up to 4 years; capped at 50 proposals. ICMR institutes and scientists are not eligible as PIs.",
+    url: "https://www.icmr.gov.in/icmrobject/uploads/Call/1793962653_4_intermediatenischayakanveshanfollowongrants2027.pdf"
   },
   {
     ref: "ANRF/RF/2026",
     title: "ANRF-Ramanujan Fellowship 2026",
     org: "ANRF", cat: "Science & Engineering", tier: 1,
-    deadlineDate: "2026-12-31", deadlineLabel: "31 Dec 2026, 17:00 hrs",
+    deadlineDate: "2026-12-31", deadlineLabel: "31 Dec 2026",
     desc: "For Indian scientists and engineers working abroad to return to India. ₹1.35L/month plus ₹7L/yr research grant for 5 years. Nominations for 2026 are accepted until 31 Dec 2026.",
-    url: "https://anrfonline.in/ANRF/Ramanujan_fellowship?HomePage=New"
+    url: "https://anrfonline.in/ANRF/Ramanujan_fellowship?HomePage=New",
+    docType: "page"
   },
   {
     ref: "MOSPI/GIA/2026",
     title: "MoSPI Research Study Grant-in-Aid — 13 Open Research Themes",
     org: "MoSPI", cat: "Social Sciences", tier: 2,
     deadlineDate: null, deadlineLabel: "Open — no fixed deadline (apply at the earliest)",
-    isNew: true,
     desc: "MoSPI invites research proposals from eligible not-for-profit research institutions under the Grant-in-Aid component of its Capacity Development Scheme. Themes include national accounts, price statistics, survey methodology, alternative data (GST, mobile phone, administrative), AI/ML and governance.",
     url: "https://www.mospi.gov.in/research-proposals",
     docType: "page"
